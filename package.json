@@ -1,0 +1,20 @@
+{
+  "name": "cozo",
+  "version": "0.0.1",
+  "description": "",
+  "homepage": "https://github.com/homayoun1390z-sys/cozo#readme",
+  "bugs": {
+    "url": "https://github.com/homayoun1390z-sys/cozo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/homayoun1390z-sys/cozo.git"
+  },
+  "license": "ISC",
+  "author": "homayoun1390z",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
